@@ -1,3 +1,5 @@
+## This page will be divided into smaller "per object" pages for more convenient access
+
 ### Answer
 status: [under discussion]
 * id - GUID. Uniq identifier in system.
