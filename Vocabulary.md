@@ -6,3 +6,4 @@ List of terms to describing certain entities:
 * **Evaluation session** - the same as Evaluation.
 * **Question** _Entity_ - Specific question with set of possible answers, indication which answers a correct and meta information: additional information, that can be useful to identify root of this question, calculate evaluation score etc.
 * **Test scenario** - the same as Evaluation scenario
+* **Evaluation Result** - result of _Evaluation_ of a concrete user
